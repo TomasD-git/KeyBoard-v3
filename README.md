@@ -7,11 +7,15 @@
 [{y:-0.25,x:15.5},"PgUp"], [{y:-0.75,w:1.75},"Caps","A","S","D","F","G","H","J","K","L",";","'",{w:2.25},"Enter"],   
 [{y:-0.25,x:15.5},"PgDn"],  
 [{y:-0.75,w:2.25},"Shift","Z","X","C","V","B","N","M",",",".","/",{w:1.75},"Shift",{x:0.25},"up"],   
-[{w:1.25},"Ctrl",{w:1.25},"Win",{w:1.25},"Alt",{w:6.25},"Space",{w:1.25},"Alt",{w:1.25},"Fn",{x:0.75},"left","down","right"]  
+[{w:1.25},"Ctrl",{w:1.25},"Win",{w:1.25},"Alt",{w:6.25},"Space",{w:1.25},"Alt",{w:1.25},"Fn",{x:0.75},"left","down","right"] 
+
+
+<img width="900" height="278" alt="image" src="https://github.com/user-attachments/assets/7ce42de2-de3f-4dbf-9152-e1ec70efb903" />  
 
 
 
 
 
 
-https://www.aliexpress.com/item/1005007360831985.html
+
+https://www.aliexpress.com/item/1005007360831985.html  
