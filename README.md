@@ -24,5 +24,5 @@ https://www.aliexpress.com/item/1005004495382658.html  //  20 x 13mm (D x H)
 
 https://www.aliexpress.com/item/1005012896076360.html  //  M2 Phillips Flat Head  
 
-https://www.aliexpress.com/item/1005007469901356.html  //  M2(OD3mm) Length 2mm m2 heatset insert  
+https://www.aliexpress.com/item/1005007469901356.html  //  M2(OD3mm) Length 2mm heatset insert  
 
