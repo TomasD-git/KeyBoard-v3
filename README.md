@@ -16,6 +16,14 @@
 </details>
 
 <details>
+<summary>Description</summary>
+65 percent keyboard, uses a keyboard matrix with 66 keys which include a rotary encoder for controlling volume.  
+The PCB stackup uses 4 layers, top and bottom for components and most of the routing, one of the 2 on the inside is a ground layer and the last one is a power layer.  
+I made my own CAD enclosure with 10 screws with heatset inserts holding the frame in place.  
+
+</details>
+
+<details>
 <summary>BOM</summary>
 
 | Name                                | Purpose                                                                                  | Quantity | Total Cost (USD) | Link                                                  |
