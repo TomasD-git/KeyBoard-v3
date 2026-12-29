@@ -4,11 +4,23 @@
 
 
 
+<details>
+<summary>BOM</summary>
 
+| Name                                | Purpose                                                                                  | Quantity | Total Cost (USD) | Link                                                  |
+|-------------------------------------|------------------------------------------------------------------------------------------|----------|------------------|-------------------------------------------------------|
+| M2(OD3mm) Length 2mm heatset insert | holds screws in place                                                                    | 50       | 4.33             | https://www.aliexpress.com/item/1005007469901356.html |
+| M2L8 Phillips Flat Head             | screws which hold the case in place                                                      | 100      | 10.72            | https://www.aliexpress.com/item/1005012896076360.html |
+| 20 x 13mm (D x H) knob cap          | cap on rotary encoder                                                                    | 2        | 4.45             | https://www.aliexpress.com/item/1005004495382658.html |
+| Keycaps                             | on top of switches                                                                       | 1        | 13.99            | https://www.aliexpress.com/item/1005007360831985.html |
+| 15mm Half handle rotary encoder     | on the PCB                                                                               | 2        | 4.72             | https://www.aliexpress.com/item/1005005983134515.html |
+| Silent Peach V3                     | the mechanical switches used to type                                                     | 70       | 15.69            | https://www.aliexpress.com/item/1005007433195377.html |
+| PCB + PCBA                          | PCB which connects all the components, plus all components and their assembly to the PCB | 2        | 136.81           | https://jlcpcb.com                                    |
+| 3D printed case                     | hold pcb in place                                                                        | 1        | ???              | jlc3dp or printing legion                             |
+| EU tariffs, taxes, shipping         |                                                                                          |          | 113.98           |                                                       |
+|                                     |                                                                                          | Total    | 304.69           |                                                       |
 
-
-
-
+</details>
 
 <details>
 <summary>Layout of the keyboard</summary>
